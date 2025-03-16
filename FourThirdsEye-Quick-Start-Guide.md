@@ -12,7 +12,7 @@ Make sure you are using either RPI5 board or your Raspberry Pi Compute Module 4 
 2.a Attach the FourThirdsEye camera board to the Raspberry Pi board using the 22-pin FPC connector to CAM1 connector. The FPC contact should face up rather then down. [Check FPC Guide here](https://github.com/will127534/FourThirdsEye/wiki/How-to-connect-the-FPC-connector)  
 2.b Ensure that the camera board is securely connected and that the pins are properly aligned.  
 2.c The result should look like the following:  
-![](https://github.com/will127534/FourThirdsEye/blob/images/RPI5CAM.jpg)
+![_DSC8046](https://github.com/user-attachments/assets/11633bcb-2289-476c-872c-bd540bac26e6)
 
 ## 3. Set Up the Operating System
 
