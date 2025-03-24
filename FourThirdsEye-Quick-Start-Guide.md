@@ -23,7 +23,7 @@ Make sure you are using either RPI5 board or your Raspberry Pi Compute Module 4 
 Connect your Raspberry Pi Compute Module 4 board or Raspberry Pi 5 to a power source and boot up the operating system.
 
 ## 5. Compile and Install the Camera Driver
-We need to recompile Libcamera and Libcamera-apps/rpicam-apps so that they recognize the IMX585 sensor. The following steps are similar to the [Libcamera Compile Guide](https://www.raspberrypi.com/documentation/computers/camera_software.html#building-libcamera-and-libcamera-apps), but the repository is changed to a forked version that supports IMX294 (https://github.com/will127534/libcamera).
+We need to recompile Libcamera and Libcamera-apps/rpicam-apps so that they recognize the IMX294 sensor. The following steps are similar to the [Libcamera Compile Guide](https://www.raspberrypi.com/documentation/computers/camera_software.html#building-libcamera-and-libcamera-apps), but the repository is changed to a forked version that supports IMX294 (https://github.com/will127534/libcamera).
 
 ### 5.a Install the required dependencies:  
 
