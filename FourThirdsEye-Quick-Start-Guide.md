@@ -78,7 +78,7 @@ git clone https://github.com/will127534/imx294-v4l2-driver.git
 cd imx294-v4l2-driver/
 ```
 
-For kernel V6.12, use the branch 6.12.y:  
+For kernel 6.12.y, use the branch 6.12.y:  
 ```bash
 cd ~
 git clone https://github.com/will127534/imx294-v4l2-driver.git --branch 6.12.y
