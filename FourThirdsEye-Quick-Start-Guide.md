@@ -123,6 +123,18 @@ Once the Raspberry Pi has rebooted, open a terminal window and run the following
 If you want to run it through SSH terminal and see the preview on a HDMI monitor like me, you can use:  
 `export DISPLAY=:0; rpicam-still -r -o test.jpg -f -t 0`
 
+## 9. Picamera2
+One of the issue is that libcamera installed it's python binding to a different location, while the OS has a default package, so we need to remove the one in the system and add our new libcamera python binding to the list.
+
+``` bash
+sudo dpkg --remove --force-depends python3-libcamera
+echo "/usr/local/lib/aarch64-linux-gnu/python3.13/site-packages" | \
+  sudo tee /usr/local/lib/python3.13/dist-packages/local-libcamera.pth
+```
+
+Now picamera2 should be working.
+
+
 ## Footnote + Troubleshooting steps:
 
 1. "rpicam-apps only supports the raspberry pi platform"
