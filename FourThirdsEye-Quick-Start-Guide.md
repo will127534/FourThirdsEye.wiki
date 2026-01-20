@@ -124,14 +124,15 @@ If you want to run it through SSH terminal and see the preview on a HDMI monitor
 `export DISPLAY=:0; rpicam-still -r -o test.jpg -f -t 0`
 
 ## 9. Picamera2
-One of the issue is that libcamera installed it's python binding to a different location, while the OS has a default package, so we need to remove the one in the system and add our new libcamera python binding to the list.
+The current libcamera fork is for python3-libcamera=0.6.0+rpt20251202-1 and python3-picamera2=0.3.33-1
 
 ``` bash
-sudo dpkg --remove --force-depends python3-libcamera
+sudo apt remove python3-libcamera python3-picamera2
+sudo apt install python3-libcamera=0.6.0+rpt20251202-1 python3-picamera2=0.3.33-1
+
 echo "/usr/local/lib/aarch64-linux-gnu/python3.13/site-packages" | \
   sudo tee /usr/local/lib/python3.13/dist-packages/local-libcamera.pth
 ```
-
 Now picamera2 should be working.
 
 
